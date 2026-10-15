@@ -50,11 +50,6 @@ const myStreams = [
         "type": "youtube"
     },
     {
-        "name": "GB News",
-        "url": "https://m.youtube.com/watch?v=I8E6eDmhegY",
-        "type": "youtube"
-    },
-    {
         "name": "France 24 English",
         "url": "https://m.youtube.com/watch?v=HvZt-nh9sGg",
         "type": "youtube"
@@ -62,11 +57,6 @@ const myStreams = [
     {
         "name": "Fox News",
         "url": "https://m.youtube.com/watch?v=C96oohpWBGw",
-        "type": "youtube"
-    },
-    {
-        "name": "CNA Insider",
-        "url": "https://www.youtube.com/watch?v=fSUMKrxPEd8",
         "type": "youtube"
     },
     {
