@@ -6,22 +6,22 @@ const myStreams = [
     },
     {
         "name": "Official iNews",
-        "url": "https://m.youtube.com/watch?v=UMe1AKUyUN0",
+        "url": "https://m.youtube.com/watch?v=EvW79xg88xc",
         "type": "youtube"
     },
     {
         "name": "CNN Indonesia",
-        "url": "https://m.youtube.com/watch?v=PDDOkUq33Sw",
+        "url": "https://m.youtube.com/watch?v=jWfQVN-XKSgx",
         "type": "youtube"
     },
     {
         "name": "tvOne",
-        "url": "https://m.youtube.com/watch?v=rQJoEpzKkNk",
+        "url": "https://m.youtube.com/watch?v=dzolfwJqS-E&pp=ygUFdHZvbmU%3D",
         "type": "youtube"
     },
     {
         "name": "MetroTV",
-        "url": "https://m.youtube.com/watch?v=oUYnZv_G82Q",
+        "url": "https://m.youtube.com/watch?v=tiIOHgDI3Ow",
         "type": "youtube"
     },
     {
