@@ -26,7 +26,7 @@ const myStreams = [
     },
     {
         "name": "Sky News",
-        "url": "https://m.youtube.com/watch?v=xDWQ3LkccY8",
+        "url": "https://www.youtube.com/watch?v=53SxFKpbKDE",
         "type": "youtube"
     },
     {
@@ -36,7 +36,7 @@ const myStreams = [
     },
     {
         "name": "ABC News",
-        "url": "https://m.youtube.com/watch?v=iipR5yUp36o",
+        "url": "https://www.youtube.com/watch?v=KQhNZQ_Uag8",
         "type": "youtube"
     },
     {
@@ -81,7 +81,7 @@ const myStreams = [
     },
     {
         "name": "Schwab Network",
-        "url": "https://m.youtube.com/watch?v=3etkI14QncQ",
+        "url": "https://www.youtube.com/watch?v=Sj1NLE3MRI8",
         "type": "youtube"
     },
     {
@@ -97,11 +97,6 @@ const myStreams = [
     {
         "name": "MSMojo",
         "url": "https://m.youtube.com/watch?v=9gtxyOwIBxs",
-        "type": "youtube"
-    },
-    {
-        "name": "WatchMojo Top 10",
-        "url": "https://m.youtube.com/watch?v=AHa_Uz50sJk",
         "type": "youtube"
     },
     {
