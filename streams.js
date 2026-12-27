@@ -11,7 +11,7 @@ const myStreams = [
     },
     {
         "name": "CNN Indonesia",
-        "url": "https://m.youtube.com/watch?v=jWfQVN-XKSgx",
+        "url": "https://www.youtube.com/watch?v=jWfQVN-XKSg",
         "type": "youtube"
     },
     {
